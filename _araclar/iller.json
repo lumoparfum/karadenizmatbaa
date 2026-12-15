@@ -1,7 +1,7 @@
 {
  "adana-matbaa": {
   "il": "Adana",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Adana'nın 15 ilçesine hızlı teslimat. Tekstil, tarım, organize sanayi, gıda ve fuar organizasyonlarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Adana'nın 15 ilçesine hızlı teslimat. Tekstil, tarım, organize sanayi, gıda ve fuar organizasyonlarına özel çözümler.",
   "ilceler": [
    "Aladağ",
    "Ceyhan",
@@ -98,11 +98,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Adana'da Seyhan ve Çukurova'daki ticaret ve hizmet işletmelerine, organize sanayi bölgesindeki firmalara ve tarım işletmelerine baskı yapıyoruz. Kartvizit, makbuz, ürün etiketi ve broşür en çok istenen ürünler. 16 kategoride fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Adana'ya kargoya verilsin."
+  "giris": "Adana'da Seyhan ve Çukurova'daki ticaret ve hizmet işletmelerine, organize sanayi bölgesindeki firmalara ve tarım işletmelerine baskı yapıyoruz. Kartvizit, makbuz, ürün etiketi ve broşür en çok istenen ürünler. 16 kategoride fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Adana'ya kargoya verilsin."
  },
  "adiyaman-matbaa": {
   "il": "Adıyaman",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Adıyaman'ın 9 ilçesine hızlı teslimat. Nemrut Dağı UNESCO turizmi, Kahta, Cendere Köprüsü, tütün ve badem üreticilerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Adıyaman'ın 9 ilçesine hızlı teslimat. Nemrut Dağı UNESCO turizmi, Kahta, Cendere Köprüsü, tütün ve badem üreticilerine özel çözümler.",
   "ilceler": [
    "Besni",
    "Çelikhan",
@@ -190,7 +190,7 @@
  },
  "afyon-matbaa": {
   "il": "Afyon",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Afyon'un 18 ilçesine hızlı teslimat. Gıda (sucuk, kaymak), termal turizm ve mermer sektörü işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Afyon'un 18 ilçesine hızlı teslimat. Gıda (sucuk, kaymak), termal turizm ve mermer sektörü işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Başmakçı",
@@ -296,7 +296,7 @@
  },
  "agri-matbaa": {
   "il": "Ağrı",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ağrı'nın 8 ilçesine hızlı teslimat. Ağrı Dağı ve İshak Paşa Sarayı turizmi, Doğubayazıt, hayvancılık ve sınır ticareti işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ağrı'nın 8 ilçesine hızlı teslimat. Ağrı Dağı ve İshak Paşa Sarayı turizmi, Doğubayazıt, hayvancılık ve sınır ticareti işletmelerine özel çözümler.",
   "ilceler": [
    "Diyadin",
    "Doğubayazıt",
@@ -382,7 +382,7 @@
  },
  "aksaray-matbaa": {
   "il": "Aksaray",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Aksaray'ın 7 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Aksaray'ın 7 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Ağaçören",
@@ -466,7 +466,7 @@
  },
  "amasya-matbaa": {
   "il": "Amasya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Amasya'nın 7 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Amasya'nın 7 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Göynücek",
@@ -550,7 +550,7 @@
  },
  "ankara-matbaa": {
   "il": "Ankara",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. OSTİM, İvedik, Siteler, Çankaya, Keçiören ve Ankara'nın 25 ilçesine hızlı teslimat. Üniversitelere, sanayi bölgelerine ve kurumsal firmalara özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. OSTİM, İvedik, Siteler, Çankaya, Keçiören ve Ankara'nın 25 ilçesine hızlı teslimat. Üniversitelere, sanayi bölgelerine ve kurumsal firmalara özel çözümler.",
   "ilceler": [
    "Akyurt",
    "Altındağ",
@@ -616,7 +616,7 @@
    },
    {
     "q": "Siteler'deki matbaa yoğunluğuna rağmen neden Karadeniz Matbaa?",
-    "a": "Siteler'de onlarca matbaa var, ancak hiçbirinde KDV dahil net fiyat, 1 dakikada WhatsApp sipariş, üyeliksiz işlem ve ertesi gün teslimat yok. Biz dijital çağın matbaası olarak şeffaflık ve hızda fark yaratıyoruz."
+    "a": "Siteler'de onlarca matbaa var, ancak hiçbirinde net fiyat, 1 dakikada WhatsApp sipariş, üyeliksiz işlem ve ertesi gün teslimat yok. Biz dijital çağın matbaası olarak şeffaflık ve hızda fark yaratıyoruz."
    },
    {
     "q": "Kartvizit fiyatları ne kadar?",
@@ -639,11 +639,11 @@
     "a": "Baskıya hazır tasarımlarınızı (PDF, Corel veya Illustrator formatında) WhatsApp destek hattımızdan veya e-posta adresimiz üzerinden bize ileterek anında fiyat alıp siparişinizi oluşturabilirsiniz."
    }
   ],
-  "giris": "Ankara'da kartvizitten broşüre, magnetten etikete 16 kategoride baskıyı KDV dahil açık fiyatla yapıyoruz. OSTİM, İvedik ve Siteler'deki sanayi firmaları, Çankaya ve Kızılay'daki ofisler, üniversiteler ve kamu kurumlarıyla dolu Ankara'da en çok kartvizit, antetli kağıt, cepli dosya ve broşür isteniyor. Tasarımınızı WhatsApp'tan gönderin; baskınız İstanbul Topkapı'daki tesisimizde basılır ve ertesi gün Ankara'ya kargoya verilir."
+  "giris": "Ankara'da kartvizitten broşüre, magnetten etikete 16 kategoride baskıyı açık fiyatla yapıyoruz. OSTİM, İvedik ve Siteler'deki sanayi firmaları, Çankaya ve Kızılay'daki ofisler, üniversiteler ve kamu kurumlarıyla dolu Ankara'da en çok kartvizit, antetli kağıt, cepli dosya ve broşür isteniyor. Tasarımınızı WhatsApp'tan gönderin; baskınız İstanbul Topkapı'daki tesisimizde basılır ve ertesi gün Ankara'ya kargoya verilir."
  },
  "antalya-matbaa": {
   "il": "Antalya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Antalya'nın 19 ilçesine hızlı teslimat. Turizm, otel, restoran işletmeleri, seracılık ve tarım firmalarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Antalya'nın 19 ilçesine hızlı teslimat. Turizm, otel, restoran işletmeleri, seracılık ve tarım firmalarına özel çözümler.",
   "ilceler": [
    "Akseki",
    "Aksu",
@@ -748,11 +748,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Antalya'da oteller, restoranlar ve turizm acenteleri için broşür, amerikan servis, kapı askılık ve magnet baskısı yapıyoruz; Muratpaşa, Konyaaltı, Lara, Alanya ve Manavgat'taki işletmelere sezon öncesi toplu baskı hazırlıyoruz. Fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Antalya'ya kargoya verilsin."
+  "giris": "Antalya'da oteller, restoranlar ve turizm acenteleri için broşür, amerikan servis, kapı askılık ve magnet baskısı yapıyoruz; Muratpaşa, Konyaaltı, Lara, Alanya ve Manavgat'taki işletmelere sezon öncesi toplu baskı hazırlıyoruz. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Antalya'ya kargoya verilsin."
  },
  "ardahan-matbaa": {
   "il": "Ardahan",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ardahan'ın 6 ilçesine hızlı teslimat. Çıldır Gölü ve atlı kızak turizmi, kaz yetiştiriciliği, hayvancılık ve Damal bebekleri el sanatlarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ardahan'ın 6 ilçesine hızlı teslimat. Çıldır Gölü ve atlı kızak turizmi, kaz yetiştiriciliği, hayvancılık ve Damal bebekleri el sanatlarına özel çözümler.",
   "ilceler": [
    "Çıldır",
    "Damal",
@@ -834,7 +834,7 @@
  },
  "artvin-matbaa": {
   "il": "Artvin",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Artvin'in 8 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Artvin'in 8 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Ardanuç",
@@ -920,7 +920,7 @@
  },
  "aydin-matbaa": {
   "il": "Aydın",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Aydın'ın 17 ilçesine hızlı teslimat. Turizm işletmeleri (Kuşadası, Didim), incir/zeytin üreticileri ve tarım firmalarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Aydın'ın 17 ilçesine hızlı teslimat. Turizm işletmeleri (Kuşadası, Didim), incir/zeytin üreticileri ve tarım firmalarına özel çözümler.",
   "ilceler": [
    "Efeler",
    "Bozdoğan",
@@ -1024,7 +1024,7 @@
  },
  "balikesir-matbaa": {
   "il": "Balıkesir",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Balıkesir'in 20 ilçesine hızlı teslimat. Zeytin/zeytinyağı üreticileri (Edremit, Ayvalık), turizm ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Balıkesir'in 20 ilçesine hızlı teslimat. Zeytin/zeytinyağı üreticileri (Edremit, Ayvalık), turizm ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Karesi",
    "Altıeylül",
@@ -1134,7 +1134,7 @@
  },
  "bartin-matbaa": {
   "il": "Bartın",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bartın'ın 4 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bartın'ın 4 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Amasra",
@@ -1212,7 +1212,7 @@
  },
  "batman-matbaa": {
   "il": "Batman",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Batman'ın 6 ilçesine hızlı teslimat. Petrol ve enerji firmaları, Hasankeyf turizmi, organize sanayi ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Batman'ın 6 ilçesine hızlı teslimat. Petrol ve enerji firmaları, Hasankeyf turizmi, organize sanayi ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Beşiri",
    "Gercüş",
@@ -1294,7 +1294,7 @@
  },
  "bayburt-matbaa": {
   "il": "Bayburt",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bayburt'un 3 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bayburt'un 3 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Aydıntepe",
@@ -1370,7 +1370,7 @@
  },
  "bilecik-matbaa": {
   "il": "Bilecik",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bilecik'in 8 ilçesine hızlı teslimat. Bozüyük seramik ve toprak sanayi, Söğüt Osmanlı mirası turizmi, organize sanayi, tarım ve ticaret işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bilecik'in 8 ilçesine hızlı teslimat. Bozüyük seramik ve toprak sanayi, Söğüt Osmanlı mirası turizmi, organize sanayi, tarım ve ticaret işletmelerine özel çözümler.",
   "ilceler": [
    "Bozüyük",
    "Gölpazarı",
@@ -1456,7 +1456,7 @@
  },
  "bingol-matbaa": {
   "il": "Bingöl",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bingöl'ün 8 ilçesine hızlı teslimat. Bal üreticileri, yüzen ada turizmi, hayvancılık ve kaplıca işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bingöl'ün 8 ilçesine hızlı teslimat. Bal üreticileri, yüzen ada turizmi, hayvancılık ve kaplıca işletmelerine özel çözümler.",
   "ilceler": [
    "Adaklı",
    "Genç",
@@ -1542,7 +1542,7 @@
  },
  "bitlis-matbaa": {
   "il": "Bitlis",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bitlis'in 7 ilçesine hızlı teslimat. Ahlat Selçuklu mirası turizmi, Van Gölü kıyısı Tatvan, tütün üreticileri ve Nemrut Dağı işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bitlis'in 7 ilçesine hızlı teslimat. Ahlat Selçuklu mirası turizmi, Van Gölü kıyısı Tatvan, tütün üreticileri ve Nemrut Dağı işletmelerine özel çözümler.",
   "ilceler": [
    "Adilcevaz",
    "Ahlat",
@@ -1626,7 +1626,7 @@
  },
  "bolu-matbaa": {
   "il": "Bolu",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bolu'nun 9 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bolu'nun 9 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Dörtdivan",
@@ -1714,7 +1714,7 @@
  },
  "burdur-matbaa": {
   "il": "Burdur",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Burdur'un 11 ilçesine hızlı teslimat. Mermer fabrikaları, lavanta ve gül üreticileri, süt ürünleri işletmeleri ve turizm sektörüne özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Burdur'un 11 ilçesine hızlı teslimat. Mermer fabrikaları, lavanta ve gül üreticileri, süt ürünleri işletmeleri ve turizm sektörüne özel çözümler.",
   "ilceler": [
    "Ağlasun",
    "Altınyayla",
@@ -1806,7 +1806,7 @@
  },
  "bursa-matbaa": {
   "il": "Bursa",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bursa'nın 17 ilçesine hızlı teslimat. Otomotiv (TOFAŞ, Oyak Renault), İnegöl mobilya, tekstil, Uludağ kayak turizmi, Gemlik zeytini, İznik çinisi, termal (Osmangazi, Gemlik Kaplıcaları) ve organize sanayi bölgelerindeki işletmelere özel çözümler. Bursa'nın sanayi ve turizm gücüne özel şeffaf fiyatlar.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Bursa'nın 17 ilçesine hızlı teslimat. Otomotiv (TOFAŞ, Oyak Renault), İnegöl mobilya, tekstil, Uludağ kayak turizmi, Gemlik zeytini, İznik çinisi, termal (Osmangazi, Gemlik Kaplıcaları) ve organize sanayi bölgelerindeki işletmelere özel çözümler. Bursa'nın sanayi ve turizm gücüne özel şeffaf fiyatlar.",
   "ilceler": [
    "Büyükorhan",
    "Gemlik",
@@ -1907,11 +1907,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Bursa'da Osmangazi, Nilüfer ve Yıldırım'daki işletmelere, tekstil ve otomotiv yan sanayi firmalarına baskı yapıyoruz. Ürün etiketi, broşür, karton çanta ve kurumsal antetli kağıt Bursa'dan en çok gelen siparişler. 16 kategoride fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Bursa'ya kargoya verilsin."
+  "giris": "Bursa'da Osmangazi, Nilüfer ve Yıldırım'daki işletmelere, tekstil ve otomotiv yan sanayi firmalarına baskı yapıyoruz. Ürün etiketi, broşür, karton çanta ve kurumsal antetli kağıt Bursa'dan en çok gelen siparişler. 16 kategoride fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Bursa'ya kargoya verilsin."
  },
  "canakkale-matbaa": {
   "il": "Çanakkale",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çanakkale'nin 12 ilçesine hızlı teslimat. Tarih turizmi işletmeleri (Gelibolu, Troya), gıda üreticileri (Ezine peyniri) ve seramik sektörüne özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çanakkale'nin 12 ilçesine hızlı teslimat. Tarih turizmi işletmeleri (Gelibolu, Troya), gıda üreticileri (Ezine peyniri) ve seramik sektörüne özel çözümler.",
   "ilceler": [
    "Merkez",
    "Ayvacık",
@@ -2005,7 +2005,7 @@
  },
  "cankiri-matbaa": {
   "il": "Çankırı",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çankırı'nın 12 ilçesine hızlı teslimat. Ilgaz Dağı kış turizmi ve kayak merkezi, kaya tuzu ve Tuz Mağarası turizmi, Çerkeş organize sanayi, tarım ve hayvancılık işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çankırı'nın 12 ilçesine hızlı teslimat. Ilgaz Dağı kış turizmi ve kayak merkezi, kaya tuzu ve Tuz Mağarası turizmi, Çerkeş organize sanayi, tarım ve hayvancılık işletmelerine özel çözümler.",
   "ilceler": [
    "Atkaracalar",
    "Bayramören",
@@ -2099,7 +2099,7 @@
  },
  "corum-matbaa": {
   "il": "Çorum",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çorum'un 14 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Çorum'un 14 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Alaca",
@@ -2197,7 +2197,7 @@
  },
  "denizli-matbaa": {
   "il": "Denizli",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Denizli'nin 19 ilçesine hızlı teslimat. Tekstil sanayi firmaları ve Pamukkale turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Denizli'nin 19 ilçesine hızlı teslimat. Tekstil sanayi firmaları ve Pamukkale turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkezefendi",
    "Pamukkale",
@@ -2305,7 +2305,7 @@
  },
  "diyarbakir-matbaa": {
   "il": "Diyarbakır",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Diyarbakır'ın 17 ilçesine hızlı teslimat. UNESCO surları ve Hevsel Bahçeleri turizmi, karpuz üreticileri, kuyumculuk, Dicle Üniversitesi ve organize sanayi firmalarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Diyarbakır'ın 17 ilçesine hızlı teslimat. UNESCO surları ve Hevsel Bahçeleri turizmi, karpuz üreticileri, kuyumculuk, Dicle Üniversitesi ve organize sanayi firmalarına özel çözümler.",
   "ilceler": [
    "Bağlar",
    "Bismil",
@@ -2409,7 +2409,7 @@
  },
  "duzce-matbaa": {
   "il": "Düzce",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Düzce'nin 8 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Düzce'nin 8 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Akçakoca",
@@ -2495,7 +2495,7 @@
  },
  "edirne-matbaa": {
   "il": "Edirne",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Edirne'nin 9 ilçesine hızlı teslimat. UNESCO Selimiye Camii ve Osmanlı mirası turizmi, Kırkpınar Yağlı Güreşleri organizasyonları, Kapıkule sınır kapısı ticareti, ayçiçeği ve çeltik tarımı, Saros Körfezi turizmi, ciğer ve badem ezmesi gastronomi işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Edirne'nin 9 ilçesine hızlı teslimat. UNESCO Selimiye Camii ve Osmanlı mirası turizmi, Kırkpınar Yağlı Güreşleri organizasyonları, Kapıkule sınır kapısı ticareti, ayçiçeği ve çeltik tarımı, Saros Körfezi turizmi, ciğer ve badem ezmesi gastronomi işletmelerine özel çözümler.",
   "ilceler": [
    "Enez",
    "Havsa",
@@ -2583,7 +2583,7 @@
  },
  "elazig-matbaa": {
   "il": "Elazığ",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Elazığ'ın 11 ilçesine hızlı teslimat. Harput turizmi, kayısı üreticileri, şarapçılık, baraj ve enerji firmaları, üniversite işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Elazığ'ın 11 ilçesine hızlı teslimat. Harput turizmi, kayısı üreticileri, şarapçılık, baraj ve enerji firmaları, üniversite işletmelerine özel çözümler.",
   "ilceler": [
    "Ağın",
    "Alacakaya",
@@ -2675,7 +2675,7 @@
  },
  "erzincan-matbaa": {
   "il": "Erzincan",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Erzincan'ın 9 ilçesine hızlı teslimat. Tulum peyniri üreticileri, organize sanayi firmaları, Kemaliye turizmi ve Fırat Nehri işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Erzincan'ın 9 ilçesine hızlı teslimat. Tulum peyniri üreticileri, organize sanayi firmaları, Kemaliye turizmi ve Fırat Nehri işletmelerine özel çözümler.",
   "ilceler": [
    "Çayırlı",
    "İliç",
@@ -2763,7 +2763,7 @@
  },
  "erzurum-matbaa": {
   "il": "Erzurum",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Erzurum'un 20 ilçesine hızlı teslimat. Kış turizmi (Palandöken), cağ kebabı restoranları, Oltu taşı kuyumcuları ve hayvancılık işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Erzurum'un 20 ilçesine hızlı teslimat. Kış turizmi (Palandöken), cağ kebabı restoranları, Oltu taşı kuyumcuları ve hayvancılık işletmelerine özel çözümler.",
   "ilceler": [
    "Aşkale",
    "Aziziye",
@@ -2873,7 +2873,7 @@
  },
  "eskisehir-matbaa": {
   "il": "Eskişehir",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Eskişehir'in 14 ilçesine hızlı teslimat. Üniversite/öğrenci işletmeleri ve lületaşı el sanatları sektörüne özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Eskişehir'in 14 ilçesine hızlı teslimat. Üniversite/öğrenci işletmeleri ve lületaşı el sanatları sektörüne özel çözümler.",
   "ilceler": [
    "Odunpazarı",
    "Tepebaşı",
@@ -2971,7 +2971,7 @@
  },
  "gaziantep-matbaa": {
   "il": "Gaziantep",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Gaziantep'in 9 ilçesine hızlı teslimat. Baklava ve fıstık üreticileri, gastronomi turizmi işletmeleri, organize sanayi, Zeugma Mozaik Müzesi çevresi turizm firmalarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Gaziantep'in 9 ilçesine hızlı teslimat. Baklava ve fıstık üreticileri, gastronomi turizmi işletmeleri, organize sanayi, Zeugma Mozaik Müzesi çevresi turizm firmalarına özel çözümler.",
   "ilceler": [
    "Araban",
    "İslahiye",
@@ -3056,11 +3056,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Gaziantep'te Şehitkamil ve Şahinbey'deki işletmelere, organize sanayi bölgesindeki tekstil ve gıda üreticilerine baskı yapıyoruz. Baklava ve fıstık işletmeleri için ambalaj kutusu, ürün etiketi ve karton çanta, ofisler için kartvizit ve antetli kağıt basıyoruz. Fiyatlar KDV dahil; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Gaziantep'e kargoya verilsin."
+  "giris": "Gaziantep'te Şehitkamil ve Şahinbey'deki işletmelere, organize sanayi bölgesindeki tekstil ve gıda üreticilerine baskı yapıyoruz. Baklava ve fıstık işletmeleri için ambalaj kutusu, ürün etiketi ve karton çanta, ofisler için kartvizit ve antetli kağıt basıyoruz. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Gaziantep'e kargoya verilsin."
  },
  "giresun-matbaa": {
   "il": "Giresun",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Giresun'un 16 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Giresun'un 16 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Alucra",
@@ -3162,7 +3162,7 @@
  },
  "gumushane-matbaa": {
   "il": "Gümüşhane",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Gümüşhane'nin 6 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Gümüşhane'nin 6 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Kelkit",
@@ -3244,7 +3244,7 @@
  },
  "hakkari-matbaa": {
   "il": "Hakkari",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Hakkari'nin 5 ilçesine hızlı teslimat. Cilo Dağı dağcılık turizmi, bal üreticileri, sınır ticareti ve Yüksekova işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Hakkari'nin 5 ilçesine hızlı teslimat. Cilo Dağı dağcılık turizmi, bal üreticileri, sınır ticareti ve Yüksekova işletmelerine özel çözümler.",
   "ilceler": [
    "Çukurca",
    "Derecik",
@@ -3324,7 +3324,7 @@
  },
  "hatay-matbaa": {
   "il": "Hatay",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Hatay'ın 15 ilçesine hızlı teslimat. Gastronomi, demir-çelik, liman ticareti, defne sabunu ve zeytinyağı üreticilerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Hatay'ın 15 ilçesine hızlı teslimat. Gastronomi, demir-çelik, liman ticareti, defne sabunu ve zeytinyağı üreticilerine özel çözümler.",
   "ilceler": [
    "Altınözü",
    "Antakya",
@@ -3424,7 +3424,7 @@
  },
  "igdir-matbaa": {
   "il": "Iğdır",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Iğdır'ın 4 ilçesine hızlı teslimat. Ağrı Dağı manzarası turizmi, pamuk üreticileri, sınır ticareti, Tuzluca Tuz Mağarası işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Iğdır'ın 4 ilçesine hızlı teslimat. Ağrı Dağı manzarası turizmi, pamuk üreticileri, sınır ticareti, Tuzluca Tuz Mağarası işletmelerine özel çözümler.",
   "ilceler": [
    "Aralık",
    "Karakoyunlu",
@@ -3502,7 +3502,7 @@
  },
  "isparta-matbaa": {
   "il": "Isparta",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Isparta'nın 13 ilçesine hızlı teslimat. Gül ve gülyağı üreticileri, halıcılık, elma yetiştiricileri, lavanta ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Isparta'nın 13 ilçesine hızlı teslimat. Gül ve gülyağı üreticileri, halıcılık, elma yetiştiricileri, lavanta ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Aksu",
    "Atabey",
@@ -3598,7 +3598,7 @@
  },
  "istanbul-matbaa": {
   "il": "İstanbul",
-  "hero": "16 kategoride baskı, KDV dahil fiyatlar, WhatsApp'tan anında sipariş. İstanbul'un Avrupa ve Anadolu Yakası'nda 39 ilçeye hızlı teslimat. Kartvizit 400 TL, broşür, afiş, magnet, etiket ve daha fazlası için hemen teklif alın.",
+  "hero": "16 kategoride baskı, sitede yazılı fiyatlar, WhatsApp'tan anında sipariş. İstanbul'un Avrupa ve Anadolu Yakası'nda 39 ilçeye hızlı teslimat. Kartvizit 400 TL, broşür, afiş, magnet, etiket ve daha fazlası için hemen teklif alın.",
   "ilceler": [
    "Arnavutköy",
    "Avcılar",
@@ -3747,11 +3747,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, İstanbul içi ertesi gün kargo avantajı, jilet gibi baskı kalitesi ve İstanbul'un tüm ilçelerine sağladığımız hızlı gönderim için çözüm ortağınızız."
    }
   ],
-  "giris": "Baskı tesisimiz İstanbul'da: Topkapı 2. Matbaacılar Sitesi. İstanbul siparişleri doğrudan buradan çıkar, Avrupa ve Anadolu Yakası'nın 39 ilçesine ertesi gün kargoyla ulaşır. Kartvizit, broşür, afiş, etiket, karton çanta ve ambalaj kutusu dahil 16 kategoride fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderip onay vermeniz yeterli."
+  "giris": "Baskı tesisimiz İstanbul'da: Topkapı 2. Matbaacılar Sitesi. İstanbul siparişleri doğrudan buradan çıkar, Avrupa ve Anadolu Yakası'nın 39 ilçesine ertesi gün kargoyla ulaşır. Kartvizit, broşür, afiş, etiket, karton çanta ve ambalaj kutusu dahil 16 kategoride fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderip onay vermeniz yeterli."
  },
  "izmir-matbaa": {
   "il": "İzmir",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. İzmir'in 30 ilçesine hızlı teslimat. Sanayi, ihracat firmaları, fuar katılımcıları ve liman ticareti işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. İzmir'in 30 ilçesine hızlı teslimat. Sanayi, ihracat firmaları, fuar katılımcıları ve liman ticareti işletmelerine özel çözümler.",
   "ilceler": [
    "Konak",
    "Karşıyaka",
@@ -3878,11 +3878,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "İzmir'de Konak, Alsancak ve Bornova'daki işletmelere, Atatürk ve Kemalpaşa Organize Sanayi Bölgeleri'ndeki firmalara ve turizm sezonuna hazırlanan otel ve restoranlara baskı yapıyoruz. En çok istenenler kartvizit, broşür, etiket ve amerikan servis. Fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün İzmir'e kargoya verilsin."
+  "giris": "İzmir'de Konak, Alsancak ve Bornova'daki işletmelere, Atatürk ve Kemalpaşa Organize Sanayi Bölgeleri'ndeki firmalara ve turizm sezonuna hazırlanan otel ve restoranlara baskı yapıyoruz. En çok istenenler kartvizit, broşür, etiket ve amerikan servis. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün İzmir'e kargoya verilsin."
  },
  "kahramanmaras-matbaa": {
   "il": "Kahramanmaraş",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kahramanmaraş'ın 11 ilçesine hızlı teslimat. Tekstil ve iplik fabrikaları, dondurma üreticileri, kuyumculuk ve enerji sektörüne özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kahramanmaraş'ın 11 ilçesine hızlı teslimat. Tekstil ve iplik fabrikaları, dondurma üreticileri, kuyumculuk ve enerji sektörüne özel çözümler.",
   "ilceler": [
    "Afşin",
    "Andırın",
@@ -3974,7 +3974,7 @@
  },
  "karabuk-matbaa": {
   "il": "Karabük",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Karabük'ün 6 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Karabük'ün 6 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Eflani",
@@ -4056,7 +4056,7 @@
  },
  "karaman-matbaa": {
   "il": "Karaman",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Karaman'ın 6 ilçesine hızlı teslimat. Tarım, dondurma imalathaneleri ve doğa turizmi işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Karaman'ın 6 ilçesine hızlı teslimat. Tarım, dondurma imalathaneleri ve doğa turizmi işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Ayrancı",
@@ -4138,7 +4138,7 @@
  },
  "kars-matbaa": {
   "il": "Kars",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kars'ın 8 ilçesine hızlı teslimat. Ani Harabeleri UNESCO turizmi, Sarıkamış kayak, gravyer peyniri ve kaz üreticileri işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kars'ın 8 ilçesine hızlı teslimat. Ani Harabeleri UNESCO turizmi, Sarıkamış kayak, gravyer peyniri ve kaz üreticileri işletmelerine özel çözümler.",
   "ilceler": [
    "Akyaka",
    "Arpaçay",
@@ -4224,7 +4224,7 @@
  },
  "kastamonu-matbaa": {
   "il": "Kastamonu",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kastamonu'nun 20 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kastamonu'nun 20 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Abana",
@@ -4334,7 +4334,7 @@
  },
  "kayseri-matbaa": {
   "il": "Kayseri",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kayseri'nin 16 ilçesine hızlı teslimat. Sanayi, turizm ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kayseri'nin 16 ilçesine hızlı teslimat. Sanayi, turizm ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Akkışla",
@@ -4438,7 +4438,7 @@
  },
  "kilis-matbaa": {
   "il": "Kilis",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kilis'in 4 ilçesine hızlı teslimat. Zeytinyağı ve üzüm üreticileri, Kilis tavası gastronomi işletmeleri, sınır ticareti ve tarım firmalarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kilis'in 4 ilçesine hızlı teslimat. Zeytinyağı ve üzüm üreticileri, Kilis tavası gastronomi işletmeleri, sınır ticareti ve tarım firmalarına özel çözümler.",
   "ilceler": [
    "Elbeyli",
    "Merkez",
@@ -4516,7 +4516,7 @@
  },
  "kirikkale-matbaa": {
   "il": "Kırıkkale",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırıkkale'nin 9 ilçesine hızlı teslimat. Sanayi (savunma sanayi, TÜPRAŞ) ve ticaret işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırıkkale'nin 9 ilçesine hızlı teslimat. Sanayi (savunma sanayi, TÜPRAŞ) ve ticaret işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Bahşılı",
@@ -4604,7 +4604,7 @@
  },
  "kirklareli-matbaa": {
   "il": "Kırklareli",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırklareli'nin 8 ilçesine hızlı teslimat. Lüleburgaz organize sanayi ve cam sanayi, İğneada Longoz ormanları ve Dupnisa Mağarası doğa turizmi, ayçiçeği ve buğday üreticileri, Istranca ormanları eko-turizm, Vize tarihi miras ve Demirköy doğa sporları işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırklareli'nin 8 ilçesine hızlı teslimat. Lüleburgaz organize sanayi ve cam sanayi, İğneada Longoz ormanları ve Dupnisa Mağarası doğa turizmi, ayçiçeği ve buğday üreticileri, Istranca ormanları eko-turizm, Vize tarihi miras ve Demirköy doğa sporları işletmelerine özel çözümler.",
   "ilceler": [
    "Babaeski",
    "Demirköy",
@@ -4690,7 +4690,7 @@
  },
  "kirsehir-matbaa": {
   "il": "Kırşehir",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırşehir'in 7 ilçesine hızlı teslimat. Tarım, hayvancılık ve Ahi kültürü işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kırşehir'in 7 ilçesine hızlı teslimat. Tarım, hayvancılık ve Ahi kültürü işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Akçakent",
@@ -4774,7 +4774,7 @@
  },
  "kocaeli-matbaa": {
   "il": "Kocaeli",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kocaeli'nin 12 ilçesine hızlı teslimat. Otomotiv (Honda, Hyundai, Ford), petrokimya (TÜPRAŞ), lastik (Goodyear, Pirelli, Brisa), liman (Derince, Dilovası), bilişim (Bilişim Vadisi), gemi inşa (Gölcük), Kartepe kayak turizmi ve organize sanayi bölgelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kocaeli'nin 12 ilçesine hızlı teslimat. Otomotiv (Honda, Hyundai, Ford), petrokimya (TÜPRAŞ), lastik (Goodyear, Pirelli, Brisa), liman (Derince, Dilovası), bilişim (Bilişim Vadisi), gemi inşa (Gölcük), Kartepe kayak turizmi ve organize sanayi bölgelerine özel çözümler.",
   "ilceler": [
    "Başiskele",
    "Çayırova",
@@ -4865,11 +4865,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Kocaeli'de İzmit, Gebze, Dilovası ve Körfez'deki sanayi firmalarına ve organize sanayi bölgelerindeki üreticilere baskı yapıyoruz. Antetli kağıt, makbuz, ürün etiketi, cepli dosya ve kartvizit Kocaeli'den en çok gelen siparişler. Fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Kocaeli'ye kargoya verilsin."
+  "giris": "Kocaeli'de İzmit, Gebze, Dilovası ve Körfez'deki sanayi firmalarına ve organize sanayi bölgelerindeki üreticilere baskı yapıyoruz. Antetli kağıt, makbuz, ürün etiketi, cepli dosya ve kartvizit Kocaeli'den en çok gelen siparişler. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Kocaeli'ye kargoya verilsin."
  },
  "konya-matbaa": {
   "il": "Konya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Konya'nın 31 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Konya'nın 31 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Karatay",
@@ -4972,11 +4972,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Konya'da Selçuklu, Meram ve Karatay'daki işletmelere, sanayi bölgelerindeki üreticilere ve tarım firmalarına baskı yapıyoruz. Kartvizit, ürün etiketi, broşür ve ambalaj kutusu Konya'dan en çok gelen siparişler. Fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Konya'ya kargoya verilsin."
+  "giris": "Konya'da Selçuklu, Meram ve Karatay'daki işletmelere, sanayi bölgelerindeki üreticilere ve tarım firmalarına baskı yapıyoruz. Kartvizit, ürün etiketi, broşür ve ambalaj kutusu Konya'dan en çok gelen siparişler. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Konya'ya kargoya verilsin."
  },
  "kutahya-matbaa": {
   "il": "Kütahya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kütahya'nın 13 ilçesine hızlı teslimat. Çini/porselen atölyeleri, seramik sanayi ve termal turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Kütahya'nın 13 ilçesine hızlı teslimat. Çini/porselen atölyeleri, seramik sanayi ve termal turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Altıntaş",
@@ -5072,7 +5072,7 @@
  },
  "malatya-matbaa": {
   "il": "Malatya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Malatya'nın 13 ilçesine hızlı teslimat. Kayısı üreticileri, organize sanayi, tekstil fabrikaları, İnönü Üniversitesi ve Darende turizmine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Malatya'nın 13 ilçesine hızlı teslimat. Kayısı üreticileri, organize sanayi, tekstil fabrikaları, İnönü Üniversitesi ve Darende turizmine özel çözümler.",
   "ilceler": [
    "Akçadağ",
    "Arapgir",
@@ -5168,7 +5168,7 @@
  },
  "manisa-matbaa": {
   "il": "Manisa",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Manisa'nın 17 ilçesine hızlı teslimat. Organize sanayi firmaları, üzüm/bağcılık ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Manisa'nın 17 ilçesine hızlı teslimat. Organize sanayi firmaları, üzüm/bağcılık ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Şehzadeler",
    "Yunusemre",
@@ -5272,7 +5272,7 @@
  },
  "mardin-matbaa": {
   "il": "Mardin",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Mardin'in 10 ilçesine hızlı teslimat. Taş evler ve tarihi turizm, Midyat telkari gümüşü, Deyrulzafaran Manastırı, Süryani kültürü ve el sanatları işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Mardin'in 10 ilçesine hızlı teslimat. Taş evler ve tarihi turizm, Midyat telkari gümüşü, Deyrulzafaran Manastırı, Süryani kültürü ve el sanatları işletmelerine özel çözümler.",
   "ilceler": [
    "Artuklu",
    "Dargeçit",
@@ -5362,7 +5362,7 @@
  },
  "mersin-matbaa": {
   "il": "Mersin",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Mersin'in 13 ilçesine hızlı teslimat. Liman, lojistik, serbest bölge firmaları, turizm işletmeleri ve tarım (narenciye, muz) sektörüne özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Mersin'in 13 ilçesine hızlı teslimat. Liman, lojistik, serbest bölge firmaları, turizm işletmeleri ve tarım (narenciye, muz) sektörüne özel çözümler.",
   "ilceler": [
    "Akdeniz",
    "Anamur",
@@ -5455,11 +5455,11 @@
     "a": "Şeffaf fiyat, aracısız fabrika fiyatları, jilet gibi baskı kalitesi ve Karadeniz'in her noktasına sağladığımız acil gönderim hızı için çözüm ortağınızız."
    }
   ],
-  "giris": "Mersin'de Yenişehir, Mezitli, Toroslar ve Akdeniz ilçelerindeki işletmelere, liman ve serbest bölgedeki firmalara, tarım ve ihracat şirketlerine baskı yapıyoruz. Ürün etiketi, ambalaj kutusu, kartvizit ve broşür en çok istenenler. Fiyatlar KDV dahil ve sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Mersin'e kargoya verilsin."
+  "giris": "Mersin'de Yenişehir, Mezitli, Toroslar ve Akdeniz ilçelerindeki işletmelere, liman ve serbest bölgedeki firmalara, tarım ve ihracat şirketlerine baskı yapıyoruz. Ürün etiketi, ambalaj kutusu, kartvizit ve broşür en çok istenenler. Fiyatlar sitede yazılı; tasarımınızı WhatsApp'tan gönderin, baskınız ertesi gün Mersin'e kargoya verilsin."
  },
  "mugla-matbaa": {
   "il": "Muğla",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Muğla'nın 13 ilçesine hızlı teslimat. Turizm işletmeleri (Bodrum, Marmaris, Fethiye), otel ve restoranlara özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Muğla'nın 13 ilçesine hızlı teslimat. Turizm işletmeleri (Bodrum, Marmaris, Fethiye), otel ve restoranlara özel çözümler.",
   "ilceler": [
    "Menteşe",
    "Bodrum",
@@ -5555,7 +5555,7 @@
  },
  "mus-matbaa": {
   "il": "Muş",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Muş'un 6 ilçesine hızlı teslimat. Lale üreticileri, Malazgirt turizmi, tarım ve hayvancılık işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Muş'un 6 ilçesine hızlı teslimat. Lale üreticileri, Malazgirt turizmi, tarım ve hayvancılık işletmelerine özel çözümler.",
   "ilceler": [
    "Bulanık",
    "Hasköy",
@@ -5637,7 +5637,7 @@
  },
  "nevsehir-matbaa": {
   "il": "Nevşehir",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Nevşehir'in 8 ilçesine hızlı teslimat. Kapadokya'nın kalbinde, turizm ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Nevşehir'in 8 ilçesine hızlı teslimat. Kapadokya'nın kalbinde, turizm ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Acıgöl",
@@ -5723,7 +5723,7 @@
  },
  "nigde-matbaa": {
   "il": "Niğde",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Niğde'nin 6 ilçesine hızlı teslimat. Tarım (patates, elma), hayvancılık ve dağcılık/doğa turizmi işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Niğde'nin 6 ilçesine hızlı teslimat. Tarım (patates, elma), hayvancılık ve dağcılık/doğa turizmi işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Altunhisar",
@@ -5805,7 +5805,7 @@
  },
  "ordu-matbaa": {
   "il": "Ordu",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ordu'nun 19 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Ordu'nun 19 ilçesine hızlı teslimat.",
   "ilceler": [
    "Altınordu",
    "Akkuş",
@@ -5913,7 +5913,7 @@
  },
  "osmaniye-matbaa": {
   "il": "Osmaniye",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Osmaniye'nin 7 ilçesine hızlı teslimat. Yer fıstığı üreticileri, organize sanayi firmaları ve tarım işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Osmaniye'nin 7 ilçesine hızlı teslimat. Yer fıstığı üreticileri, organize sanayi firmaları ve tarım işletmelerine özel çözümler.",
   "ilceler": [
    "Bahçe",
    "Düziçi",
@@ -5997,7 +5997,7 @@
  },
  "rize-matbaa": {
   "il": "Rize",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Rize'nin 12 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Rize'nin 12 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Ardeşen",
@@ -6091,7 +6091,7 @@
  },
  "sakarya-matbaa": {
   "il": "Sakarya",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sakarya'nın 16 ilçesine hızlı teslimat. Otomotiv (Toyota), Sapanca Gölü turizmi, Taraklı Osmanlı mimarisi, fındık ve ayva üreticileri, Karasu limanı, Sakarya Üniversitesi, organize sanayi (Hendek, Arifiye) ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sakarya'nın 16 ilçesine hızlı teslimat. Otomotiv (Toyota), Sapanca Gölü turizmi, Taraklı Osmanlı mimarisi, fındık ve ayva üreticileri, Karasu limanı, Sakarya Üniversitesi, organize sanayi (Hendek, Arifiye) ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Adapazarı",
    "Akyazı",
@@ -6193,7 +6193,7 @@
  },
  "samsun-matbaa": {
   "il": "Samsun",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın.",
   "ilceler": [
    "İlkadım",
    "Atakum",
@@ -6221,7 +6221,7 @@
    "Çarşamba": "Samsun Çarşamba Havalimanı'nın da bulunduğu Çarşamba'da, tarım ve ticaret sektörüne yönelik broşür, etiket ve kartvizit baskısında Bafra'dan hızlı sevkiyat sağlıyoruz.",
    "Tekkeköy": "Organize Sanayi Bölgesi'ne yakın konumuyla Tekkeköy'de; fabrikalara, imalatçılara ve depolara özel etiket, karton çanta, antetli kağıt ve toplu evrak baskısında uygun fiyat sunuyoruz.",
    "Terme": "Fındık üretimiyle bilinen sahil ilçesi Terme'de, esnaf ve üreticilere yönelik ambalaj etiketi, broşür ve kartvizit baskısında hızlı kargo ile teslimat yapıyoruz.",
-   "19 Mayıs": "Küçük ve sakin bir sahil ilçesi olan 19 Mayıs'ta, yerel işletmelere kartvizit, afiş ve broşür baskısında KDV dahil, şeffaf fiyatla hizmet veriyoruz.",
+   "19 Mayıs": "Küçük ve sakin bir sahil ilçesi olan 19 Mayıs'ta, yerel işletmelere kartvizit, afiş ve broşür baskısında şeffaf fiyatla hizmet veriyoruz.",
    "Vezirköprü": "Samsun'un iç kesimindeki büyük ilçelerinden Vezirköprü'ye, tarım ve ticaret işletmeleri için kartvizit, broşür ve fason baskı ürünlerini anlaşmalı kargo ile ulaştırıyoruz.",
    "Havza": "Termal kaplıcalarıyla tanınan Havza'da; otel, pansiyon ve turizm işletmelerine yönelik broşür, afiş ve kartvizit baskısında hızlı teklif ve uygun fiyat sunuyoruz.",
    "Ladik": "Ladik Gölü kıyısındaki bu ilçede, tarım işletmelerine ve esnafa kartvizit, broşür ve etiket baskısında şeffaf fiyat garantisiyle kargo ile teslimat sağlıyoruz.",
@@ -6297,7 +6297,7 @@
  },
  "sanliurfa-matbaa": {
   "il": "Şanlıurfa",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Şanlıurfa'nın 13 ilçesine hızlı teslimat. Göbeklitepe ve Balıklıgöl turizmi, isot ve gastronomi işletmeleri, Harran ve Halfeti turizmi, pamuk üreticilerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Şanlıurfa'nın 13 ilçesine hızlı teslimat. Göbeklitepe ve Balıklıgöl turizmi, isot ve gastronomi işletmeleri, Harran ve Halfeti turizmi, pamuk üreticilerine özel çözümler.",
   "ilceler": [
    "Akçakale",
    "Birecik",
@@ -6393,7 +6393,7 @@
  },
  "siirt-matbaa": {
   "il": "Siirt",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Siirt'in 7 ilçesine hızlı teslimat. Bıttım sabunu üreticileri, Pervari balı, fıstık üreticileri, Tillo turizmi ve el sanatları işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Siirt'in 7 ilçesine hızlı teslimat. Bıttım sabunu üreticileri, Pervari balı, fıstık üreticileri, Tillo turizmi ve el sanatları işletmelerine özel çözümler.",
   "ilceler": [
    "Baykan",
    "Eruh",
@@ -6477,7 +6477,7 @@
  },
  "sinop-matbaa": {
   "il": "Sinop",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sinop'un 9 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sinop'un 9 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Ayancık",
@@ -6565,7 +6565,7 @@
  },
  "sirnak-matbaa": {
   "il": "Şırnak",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Şırnak'ın 7 ilçesine hızlı teslimat. Cudi Dağı doğa turizmi, sınır ticareti, Cizre ve Silopi ticaret işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Şırnak'ın 7 ilçesine hızlı teslimat. Cudi Dağı doğa turizmi, sınır ticareti, Cizre ve Silopi ticaret işletmelerine özel çözümler.",
   "ilceler": [
    "Beytüşşebap",
    "Cizre",
@@ -6649,7 +6649,7 @@
  },
  "sivas-matbaa": {
   "il": "Sivas",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sivas'ın 17 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Sivas'ın 17 ilçesine hızlı teslimat. Sanayi, tarım ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Akıncılar",
@@ -6753,7 +6753,7 @@
  },
  "tekirdag-matbaa": {
   "il": "Tekirdağ",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tekirdağ'ın 11 ilçesine hızlı teslimat. Organize sanayi (Çorlu, Çerkezköy, Kapaklı), tekstil ve plastik sanayi, şaraplarıyla ünlü Şarköy bağları, Marmara Ereğlisi liman ve doğalgaz tesisleri, ayçiçeği ve tarım üreticileri, Tekirdağ köftesi restoranlarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tekirdağ'ın 11 ilçesine hızlı teslimat. Organize sanayi (Çorlu, Çerkezköy, Kapaklı), tekstil ve plastik sanayi, şaraplarıyla ünlü Şarköy bağları, Marmara Ereğlisi liman ve doğalgaz tesisleri, ayçiçeği ve tarım üreticileri, Tekirdağ köftesi restoranlarına özel çözümler.",
   "ilceler": [
    "Çerkezköy",
    "Çorlu",
@@ -6845,7 +6845,7 @@
  },
  "tokat-matbaa": {
   "il": "Tokat",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tokat'ın 12 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tokat'ın 12 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Almus",
@@ -6939,7 +6939,7 @@
  },
  "trabzon-matbaa": {
   "il": "Trabzon",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Trabzon'un 18 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Trabzon'un 18 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Akçaabat",
@@ -7045,7 +7045,7 @@
  },
  "tunceli-matbaa": {
   "il": "Tunceli",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tunceli'nin 8 ilçesine hızlı teslimat. Munzur Vadisi doğa turizmi işletmeleri, baraj projeleri, hayvancılık ve yerel ürün üreticilerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Tunceli'nin 8 ilçesine hızlı teslimat. Munzur Vadisi doğa turizmi işletmeleri, baraj projeleri, hayvancılık ve yerel ürün üreticilerine özel çözümler.",
   "ilceler": [
    "Çemişgezek",
    "Hozat",
@@ -7131,7 +7131,7 @@
  },
  "usak-matbaa": {
   "il": "Uşak",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Uşak'ın 6 ilçesine hızlı teslimat. Tekstil, deri ve battaniye üreticilerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Uşak'ın 6 ilçesine hızlı teslimat. Tekstil, deri ve battaniye üreticilerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Banaz",
@@ -7213,7 +7213,7 @@
  },
  "van-matbaa": {
   "il": "Van",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Van'ın 13 ilçesine hızlı teslimat. Van Gölü turizmi, kahvaltı salonları, Akdamar Kilisesi, Van kedisi, İpekyolu ticareti ve el sanatlarına özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Van'ın 13 ilçesine hızlı teslimat. Van Gölü turizmi, kahvaltı salonları, Akdamar Kilisesi, Van kedisi, İpekyolu ticareti ve el sanatlarına özel çözümler.",
   "ilceler": [
    "Bahçesaray",
    "Başkale",
@@ -7309,7 +7309,7 @@
  },
  "yalova-matbaa": {
   "il": "Yalova",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Yalova'nın 6 ilçesine hızlı teslimat. Termal turizm ve kaplıca otelleri, tersane ve gemi inşa (Altınova), çiçekçilik ve süs bitkileri üreticileri, liman ve organize sanayi, Çınarcık ve Armutlu turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Yalova'nın 6 ilçesine hızlı teslimat. Termal turizm ve kaplıca otelleri, tersane ve gemi inşa (Altınova), çiçekçilik ve süs bitkileri üreticileri, liman ve organize sanayi, Çınarcık ve Armutlu turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Altınova",
    "Armutlu",
@@ -7391,7 +7391,7 @@
  },
  "yozgat-matbaa": {
   "il": "Yozgat",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Yozgat'ın 14 ilçesine hızlı teslimat. Tarım ve turizm işletmelerine özel çözümler.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Yozgat'ın 14 ilçesine hızlı teslimat. Tarım ve turizm işletmelerine özel çözümler.",
   "ilceler": [
    "Merkez",
    "Akdağmadeni",
@@ -7489,7 +7489,7 @@
  },
  "zonguldak-matbaa": {
   "il": "Zonguldak",
-  "hero": "16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Zonguldak'ın 8 ilçesine hızlı teslimat.",
+  "hero": "16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Zonguldak'ın 8 ilçesine hızlı teslimat.",
   "ilceler": [
    "Merkez",
    "Alaplı",

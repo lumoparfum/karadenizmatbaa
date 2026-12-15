@@ -4,6 +4,11 @@ Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altind
 
 ## 15 Ara 2026
 
+### Etiket fiyatlari, "KDV dahil" ifadesi, brosur notu (82 sayfa)
+- **Etiket eski -> yeni:** E 340->450, 8x10CM-E 630->800, 10x17CM-E 1.210->1.500, EO 550->650, EA5 2.350->2.700, EA4 4.500->5.500, EA3 8.850->9.500.
+- **"KDV dahil" her yerden kaldirildi** (urun basligi, fiyat penceresi, meta, SSS, il metinleri, llms.txt). Neden: Semih yeni fiyatlarin KDV haric oldugunu soyledi, ifade yanlisti.
+- **Brosur penceresine not:** "Adet arttikca birim fiyat duser." (`categories` icinde `not:` alani; baska urune de eklenebilir).
+
 ### Magnet fiyatlari guncellendi (82 sayfa)
 - **Eski -> Yeni:** MAG2 660->750, 10MAG2 6.500->7.000, MAG1 740->850, 10MAG1 7.000->8.000. MAG3 25 TL -> "Ozel fiyat" (musteriye ozel fiyat veriliyor).
 - Fiyati rakam olmayan satirlarda (MAG3, FASON) dugme "Siparis" yerine "Fiyat al", WhatsApp mesaji "fiyat almak istiyorum".

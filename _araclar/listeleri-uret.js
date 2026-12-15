@@ -42,7 +42,7 @@ const iller = [...html.matchAll(/<a href="\/([a-z-]+-matbaa)">([^<]+)<\/a>/g)];
 const llms = [
     '# Karadeniz Matbaa',
     '',
-    "> Türkiye geneline online matbaa hizmeti. Toraman Matbaa (İstanbul Topkapı, 1973'ten beri) ve Uzman Reklam (Bafra, Samsun) işbirliği. Fiyatlar sitede açık ve KDV dahil; sipariş WhatsApp'tan, üyelik yok; baskı onaydan sonra ertesi gün 81 ile kargoya verilir.",
+    "> Türkiye geneline online matbaa hizmeti. Toraman Matbaa (İstanbul Topkapı, 1973'ten beri) ve Uzman Reklam (Bafra, Samsun) işbirliği. Fiyatlar sitede açık; sipariş WhatsApp'tan, üyelik yok; baskı onaydan sonra ertesi gün 81 ile kargoya verilir.",
     '',
     '- Web: https://karadenizmatbaa.com',
     '- Telefon / WhatsApp: +90 532 139 46 59',
@@ -50,7 +50,7 @@ const llms = [
     '- Üretim: 2. Matbaacılar Sitesi 5.Kat E Blok 3NE19, Topkapı / İstanbul',
     '- Çalışma saatleri: Hafta içi 09:00-19:00, Cumartesi 09:00-15:00',
     '',
-    '## Fiyatlar (KDV dahil, başlangıç)',
+    '## Fiyatlar (başlangıç)',
     '',
     ...categories.map(c => `- ${c.name}: ${c.variants[0].price.replace(' ₺', ' TL')}${birimYaz(c) ? ' / ' + birimYaz(c) : ''} – ${c.desc}`),
     '',

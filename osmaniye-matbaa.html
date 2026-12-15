@@ -453,6 +453,7 @@
         .m-head { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
         .m-head img { width: 64px; height: 64px; border-radius: var(--rs); object-fit: cover; }
         .m-head p { margin-top: 2px; }
+        .m-head p:empty { display: none; }
         .vt { width: 100%; border-collapse: collapse; font-size: .9375rem; }
         .vt td { padding: 12px 8px 12px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
         .vt td.p { font-weight: 700; color: var(--navy); white-space: nowrap; text-align: right; }
@@ -573,14 +574,14 @@
 <section id="hizmetler">
     <span id="cok-satanlar"></span><span id="fiyat"></span>
     <div class="wrap">
-        <div class="head"><h2>Osmaniye matbaa fiyatları</h2><small>KDV dahil</small></div>
+        <div class="head"><h2>Osmaniye matbaa fiyatları</h2></div>
         <div class="grid" id="productGrid">
 <!--URUNLER-->
             <button class="card" data-category="kartvizit"><img src="img/urun/kartvizit.webp" srcset="img/urun/kartvizit-160.webp 160w, img/urun/kartvizit.webp 640w" sizes="64px" alt="Kartvizit baskı" width="64" height="64" loading="lazy" /><span><span class="t">Kartvizit</span><span class="d">1.000 Adet, 250gr. Bristol, Parlak Selefon</span><span class="p">400 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="brosur"><img src="img/urun/brosur.webp" srcset="img/urun/brosur-160.webp 160w, img/urun/brosur.webp 640w" sizes="64px" alt="Broşür baskı" width="64" height="64" loading="lazy" /><span><span class="t">Broşür</span><span class="d">A6, 115gr. Kuşe, Çift Yön Parlak</span><span class="p">600 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="afis"><img src="img/urun/afis.webp" srcset="img/urun/afis-160.webp 160w, img/urun/afis.webp 640w" sizes="64px" alt="Afiş / Poster baskı" width="64" height="64" loading="lazy" /><span><span class="t">Afiş / Poster</span><span class="d">34x49 cm, 90gr. Parlak Kuşe, 100 Adet</span><span class="p">1.265 ₺ <small>/ 100 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="magnet"><img src="img/urun/magnet.webp" srcset="img/urun/magnet-160.webp 160w, img/urun/magnet.webp 640w" sizes="64px" alt="Magnet baskı" width="64" height="64" loading="lazy" /><span><span class="t">Magnet</span><span class="d">1.000 Adet, 46x68mm, Oval Kesim, Parlak Selefon</span><span class="p">750 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
-            <button class="card" data-category="etiket"><img src="img/urun/etiket.webp" srcset="img/urun/etiket-160.webp 160w, img/urun/etiket.webp 640w" sizes="64px" alt="Etiket baskı" width="64" height="64" loading="lazy" /><span><span class="t">Etiket</span><span class="d">1.000 Adet, 53x83mm, Kuşe Çıkartma, Parlak Selefon</span><span class="p">340 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+            <button class="card" data-category="etiket"><img src="img/urun/etiket.webp" srcset="img/urun/etiket-160.webp 160w, img/urun/etiket.webp 640w" sizes="64px" alt="Etiket baskı" width="64" height="64" loading="lazy" /><span><span class="t">Etiket</span><span class="d">1.000 Adet, 53x83mm, Kuşe Çıkartma, Parlak Selefon</span><span class="p">450 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="davetiye"><img src="img/urun/davetiye.webp" srcset="img/urun/davetiye-160.webp 160w, img/urun/davetiye.webp 640w" sizes="64px" alt="Davetiye baskı" width="64" height="64" loading="lazy" /><span><span class="t">Davetiye</span><span class="d">Düğün, sünnet, nişan. 250gr Bristol, Çift Yön</span><span class="p">350 ₺ <small>/ 1.000 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="karton-canta"><img src="img/urun/karton-canta.webp" srcset="img/urun/karton-canta-160.webp 160w, img/urun/karton-canta.webp 640w" sizes="64px" alt="Karton Çanta baskı" width="64" height="64" loading="lazy" /><span><span class="t">Karton Çanta</span><span class="d">Kraft çanta, e-ticaret ambalajı, markalı poşet</span><span class="p">3.450 ₺ <small>/ 250 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
             <button class="card" data-category="zarf"><img src="img/urun/zarf.webp" srcset="img/urun/zarf-160.webp 160w, img/urun/zarf.webp 640w" sizes="64px" alt="Baskılı Zarflar baskı" width="64" height="64" loading="lazy" /><span><span class="t">Baskılı Zarflar</span><span class="d">Diplomat zarf, torba zarf, kurumsal zarflar</span><span class="p">1.080 ₺ <small>/ 500 Adet</small></span></span><svg class="i chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
@@ -604,7 +605,7 @@
 <section id="ilceler">
     <div class="wrap">
         <div class="head"><h2>Osmaniye'de matbaa hizmeti</h2></div>
-        <p class="il-giris">16 kategoride baskı, ertesi gün kargo, KDV dahil fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Osmaniye'nin 7 ilçesine hızlı teslimat. Yer fıstığı üreticileri, organize sanayi firmaları ve tarım işletmelerine özel çözümler.</p>
+        <p class="il-giris">16 kategoride baskı, ertesi gün kargo, sitede yazılı fiyatlar. Kartvizit, broşür, afiş, magnet, etiket, davetiye ve daha fazlası için hemen teklif alın. Osmaniye'nin 7 ilçesine hızlı teslimat. Yer fıstığı üreticileri, organize sanayi firmaları ve tarım işletmelerine özel çözümler.</p>
         <div class="ilceler">
             <div class="ilce"><h3>Bahçe</h3><p>Bahçe ilçesinde, tarım ve ticaret işletmelerine yönelik kartvizit, broşür ve etiket baskısında uygun fiyat ve hızlı teslimat.</p></div>
             <div class="ilce"><h3>Düziçi</h3><p>Düziçi'nde, tarım ve ticaret işletmelerine yönelik kartvizit, broşür, afiş ve etiket baskısında şeffaf fiyat garantisiyle hizmet veriyoruz.</p></div>
@@ -843,7 +844,7 @@
         <button class="close-modal" onclick="closeModal('productModal')" aria-label="Kapat">&times;</button>
         <div class="m-head">
             <img id="modalImg" alt="" width="64" height="64" />
-            <div><h2 id="modalTitle">Ürün</h2><p>KDV dahil fiyatlar</p></div>
+            <div><h2 id="modalTitle">Ürün</h2><p id="modalNot"></p></div>
         </div>
         <table class="vt"><caption class="sr">Seçenekler ve fiyatlar</caption><tbody id="modalBody"></tbody></table>
         <div class="art" id="modalArticle"></div>
@@ -871,7 +872,7 @@
                 { code: 'ŞEFFAF', desc: '0,500 Mic. PVC • Renkli Baskı + Beyaz Baskı K.Lak + Oval', price: '4.000 ₺' }
             ]
         },
-        { id: 'brosur', name: 'Broşür', img: 'img/urun/brosur.webp', desc: 'A6, 115gr. Kuşe, Çift Yön Parlak', highlight: '115gr Eko Çift Yön A6 – 90x135mm', highlightPrice: '600 ₺ <small>/ 1.000 Adet</small>',
+        { id: 'brosur', name: 'Broşür', not: 'Adet arttıkça birim fiyat düşer.', img: 'img/urun/brosur.webp', desc: 'A6, 115gr. Kuşe, Çift Yön Parlak', highlight: '115gr Eko Çift Yön A6 – 90x135mm', highlightPrice: '600 ₺ <small>/ 1.000 Adet</small>',
             variants: [
                 { code: '1CA6', desc: '115gr Eko Çift Yön A6 • 90x135 • 1.000 Adet', price: '600 ₺' },
                 { code: '1CA7', desc: '115gr Eko Çift Yön A7 • 90x200 • 1.000 Adet', price: '800 ₺' },
@@ -911,15 +912,15 @@
                 { code: 'MAG3', desc: '1 cm Kare • Renkli Baskı + Parlak Selefon • 1.000 Adet', price: 'Özel fiyat' }
             ]
         },
-        { id: 'etiket', name: 'Etiket', img: 'img/urun/etiket.webp', desc: '1.000 Adet, 53x83mm, Kuşe Çıkartma, Parlak Selefon', highlight: 'E – 53x83mm Kuşe Çıkartma', highlightPrice: '340 ₺ <small>/ 1.000 Adet</small>',
+        { id: 'etiket', name: 'Etiket', img: 'img/urun/etiket.webp', desc: '1.000 Adet, 53x83mm, Kuşe Çıkartma, Parlak Selefon', highlight: 'E – 53x83mm Kuşe Çıkartma', highlightPrice: '450 ₺ <small>/ 1.000 Adet</small>',
             variants: [
-                { code: 'E', desc: '53x83mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '340 ₺' },
-                { code: '8x10CM-E', desc: '80x100mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '630 ₺' },
-                { code: '10x17CM-E', desc: '100x170mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '1.210 ₺' },
-                { code: 'EO', desc: '52x83mm • Kuşe Çıkartma • Özel Kesim • 1.000 Adet', price: '550 ₺' },
-                { code: 'EA5', desc: 'A5 148x210mm • Kuşe Çıkartma • 1.000 Adet', price: '2.350 ₺' },
-                { code: 'EA4', desc: 'A4 210x297mm • Kuşe Çıkartma • 1.000 Adet', price: '4.500 ₺' },
-                { code: 'EA3', desc: 'A3 297x420mm • Kuşe Çıkartma • 1.000 Adet', price: '8.850 ₺' }
+                { code: 'E', desc: '53x83mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '450 ₺' },
+                { code: '8x10CM-E', desc: '80x100mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '800 ₺' },
+                { code: '10x17CM-E', desc: '100x170mm • Kuşe Çıkartma • Düz Kesim • 1.000 Adet', price: '1.500 ₺' },
+                { code: 'EO', desc: '52x83mm • Kuşe Çıkartma • Özel Kesim • 1.000 Adet', price: '650 ₺' },
+                { code: 'EA5', desc: 'A5 148x210mm • Kuşe Çıkartma • 1.000 Adet', price: '2.700 ₺' },
+                { code: 'EA4', desc: 'A4 210x297mm • Kuşe Çıkartma • 1.000 Adet', price: '5.500 ₺' },
+                { code: 'EA3', desc: 'A3 297x420mm • Kuşe Çıkartma • 1.000 Adet', price: '9.500 ₺' }
             ]
         },
         { id: 'davetiye', name: 'Davetiye', img: 'img/urun/davetiye.webp', desc: 'Düğün, sünnet, nişan. 250gr Bristol, Çift Yön', highlight: '100x140mm – 250gr Bristol Çift Yön', highlightPrice: '350 ₺ <small>/ 1.000 Adet</small>',
@@ -1061,7 +1062,7 @@
         },
         etiket: {
             title: 'Etiket Baskısı: Ürünlerinizi Tanıtın ve Markalaştırın',
-            content: `<p>Etiketler, ürünlerinizi tanıtmanın ve markanızı güçlendirmenin en etkili yollarından biridir. Doğru tasarım ve kaliteli baskı ile ürünleriniz raflarda öne çıkar.</p><h3>Etiket Baskısı Seçenekleri</h3><ul><li><strong>Malzeme:</strong> Kuşe çıkartma, opak ve şeffaf seçenekler.</li><li><strong>Kesim:</strong> Düz kesim, özel kesim.</li><li><strong>Selefon:</strong> Parlak selefon ile renkler canlı, mat selefon ile şık görünüm.</li></ul><p>E modeli 53x83mm 1.000 adet için 340 TL. Hemen WhatsApp'tan sipariş verin!</p>`
+            content: `<p>Etiketler, ürünlerinizi tanıtmanın ve markanızı güçlendirmenin en etkili yollarından biridir. Doğru tasarım ve kaliteli baskı ile ürünleriniz raflarda öne çıkar.</p><h3>Etiket Baskısı Seçenekleri</h3><ul><li><strong>Malzeme:</strong> Kuşe çıkartma, opak ve şeffaf seçenekler.</li><li><strong>Kesim:</strong> Düz kesim, özel kesim.</li><li><strong>Selefon:</strong> Parlak selefon ile renkler canlı, mat selefon ile şık görünüm.</li></ul><p>E modeli 53x83mm 1.000 adet için 450 TL. Hemen WhatsApp'tan sipariş verin!</p>`
         },
         davetiye: {
             title: 'Davetiye Baskısı: Özel Günleriniz İçin Unutulmaz Tasarımlar',
@@ -1121,6 +1122,7 @@
         var cat = categories.find(function (c) { return c.id === id; });
         if (!cat) return;
         document.getElementById('modalTitle').textContent = cat.name;
+        document.getElementById('modalNot').textContent = cat.not || '';
         var img = document.getElementById('modalImg');
         img.removeAttribute('src');
         img.src = 'img/urun/' + cat.id + '-160.webp';
