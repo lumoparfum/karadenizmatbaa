@@ -2,6 +2,14 @@
 
 Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altinda; siteye cikmaz.)
 
+## 15 Ara 2026
+
+### Kartvizit fiyatlari guncellendi (82 sayfa)
+- **Eski -> Yeni (1.000 adet):** NK 245->400, NKA 255->430, MN 280->460, CYP 340->500, CYM 350->500, O-COK 440->570, S-COK 500->700, O-SEK 640->800, S-SEK 730->900, CYML 460->650.
+- **Degismeyen (kullanici soylemedi):** KL 360, O-NKA 1.700, SEFFAF 4.000. KL artik NK'dan ucuz kaldi, Semih'e soruldu.
+- "Kartvizit 245 TL" gecen her yer 400 TL: title, meta, og/twitter, SSS, JSON-LD, kartvizit yazisi, iller.json, llms.txt.
+- **Neden:** site fiyatlari eskiydi; musteriye farkli fiyat soyleniyordu. Reklam oncesi duzeltiliyor (sirada etiket ve magnet).
+
 ## 11 Kas 2026
 
 ### 81 il sayfasi yeni tasarim + SEO
