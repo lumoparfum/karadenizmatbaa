@@ -136,7 +136,7 @@ function govde(v, slug) {
     <div class="wrap">
         <nav class="kirinti" aria-label="Konum"><a href="/">Ana Sayfa</a> › ${esc(v.il)} Matbaa</nav>
         <h1>${esc(v.il)} Matbaa</h1>
-        <p class="hero-slogan">${esc(ek)} ${v.ilceler.length} ilçesine ertesi gün kargo.<br>Fiyatı gör, WhatsApp'tan yaz.</p>
+        <p class="hero-slogan">${esc(ek)} ${v.ilceler.length} ilçesine kargo.<br>Fiyatı gör, WhatsApp'tan yaz.</p>
         <a href="${wa}" target="_blank" rel="noopener noreferrer" class="btn"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp'tan Yaz</a>
     </div>
 </section>

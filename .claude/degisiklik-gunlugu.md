@@ -2,6 +2,11 @@
 
 Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altinda; siteye cikmaz.)
 
+## 16 Ara 2026
+
+### Kargo suresi duzeltildi (82 sayfa, llms.txt)
+- "Ertesi gun kargo" -> "ortalama 2-3 is gununde kargoda"; giris ve meta metinlerinde yalniz "81 ile kargo". Neden: Semih gercek surenin 2-3 is gunu oldugunu soyledi, one cikarilmasin istedi.
+
 ## 15 Ara 2026
 
 ### Etiket fiyatlari, "KDV dahil" ifadesi, brosur notu (82 sayfa)

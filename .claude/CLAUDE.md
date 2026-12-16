@@ -13,6 +13,7 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - Telefon/WhatsApp: **0532 139 46 59** (`wa.me/905321394659`). "samsuntabela.tr | 0532 220 46 49" baska isletmenin, dokunma.
 - Marka: title/H1'de "Karadeniz Matbaa"; logo altinda kucuk "Toraman Matbaa guvencesiyle" (tum sayfalarda). JSON-LD `alternateName` Karadeniz Toraman Matbaa; tam ad yalniz © ve KVKK'da.
 - Adresler: uretim Toraman Matbaa, Topkapi/Istanbul; Uzman Reklam, Bafra/Samsun. Illerde sube YOK; sahte adres/sube yazma.
+- Kargo: siparis **ortalama 2-3 is gununde** kargoya verilir (Semih, 16 Ara 2026). "Ertesi gun" YAZMA, sureyi one cikarma.
 - Fiyatlar **KDV haric** (Semih, 15 Ara 2026). Sitede "KDV dahil" YAZMA. Fiyatlari Semih guncelliyor; urun penceresindeki kucuk not `categories` icindeki `not:` alani.
 - Gorsellerdeki "Organize Matbaa" logosu da bizim, sorun degil.
 - `/xinwenzixun/87.html` 404'u Cin spam agindan, dokunma.
