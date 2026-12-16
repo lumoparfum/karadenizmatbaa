@@ -4,6 +4,9 @@ Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altind
 
 ## 16 Ara 2026
 
+### Google Ads arama kampanyasi yayinlandi
+- Neden: Semih siteye musteri getirmek istedi. Ayrintilar `CLAUDE.md` Google Ads bolumunde.
+
 ### Kargo suresi duzeltildi (82 sayfa, llms.txt)
 - "Ertesi gun kargo" -> "ortalama 2-3 is gununde kargoda"; giris ve meta metinlerinde yalniz "81 ile kargo". Neden: Semih gercek surenin 2-3 is gunu oldugunu soyledi, one cikarilmasin istedi.
 

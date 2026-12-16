@@ -44,6 +44,13 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - 11 Kas 2026 (son 28 gun): 60 tik, 2.660 gosterim, ort. konum 12,9; 81/82 sayfa dizinde. Il+matbaa konumlari: Denizli 9,6, Tekirdag 10,3, Sivas/Tokat 11, Konya 34, Antalya 42, Ankara 57, Adana 58, Gaziantep 64, Bursa/Mersin 73. "toraman matbaa" 918 gosterim / 1 tik.
 - Kiyas: ~25 Kas ve ~11 Ara 2026. Dusus varsa nedenini bul, kullaniciya sade anlat.
 
+## Google Ads (16 Ara 2026 yayinlandi)
+- Hesap adi "Karadeniz Matbaa" (hesaptaki Uzman Reklam Ads hesabina dokunma). Kampanya: Arama, tum Turkiye, 115 TL/gun, TBM en fazla 10 TL, 17 sirali kelime, 27 negatif kelime, bitis 15 Oca 2027. AI Max, otomatik oneriler ve otomatik para yukleme KAPALI kalsin.
+- Odeme: 500 TL on odeme, havale; hesaba gecmesi 3-10 gun. Para gecmeden reklam cikmaz. Yeni para yalniz Semih/Mucahit onayiyla.
+- Olcum: GA4 `whatsapp_tikla` donusum olarak bagli.
+- Reklam metninde fiyat yaziyor: **kartvizit 400, etiket 450, brosur 600, magnet 750 TL + KDV. Sitede bu fiyatlar degisirse reklami da guncelle.**
+- Siradaki: para gecince yayini dogrula; 4. gunde arama terimlerine bak, bosa giden kelimeyi kapat.
+
 ## Siradaki isler
 1. Karadeniz Matbaa icin Topkapi adresiyle Google Isletme Profili + musteri yorumlari (kullanici dogrulamasi gerekir; en buyuk eksik).
 2. 16 urun icin ayri sayfa (ornek /kartvizit-baski), il sayfalarindan link.
