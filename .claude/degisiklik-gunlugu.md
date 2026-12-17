@@ -2,6 +2,12 @@
 
 Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altinda; siteye cikmaz.)
 
+## 17 Ara 2026
+
+### Kartvizit, magnet, etiket 50 TL ucuzladi (82 sayfa + Google reklami)
+- Uc kategoride her satir 50 TL dustu (NK 400->350, MAG2 750->700, E 450->400; MAG3 ozel fiyat ayni). Semih istedi.
+- Google Ads tiklama siniri 10 TL -> 5 TL (ilk tiklar 8,57 TL geldi, pahali bulundu).
+
 ## 16 Ara 2026
 
 ### Google Ads arama kampanyasi yayinlandi
