@@ -27,7 +27,7 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - Gorseller: `img/urun/<id>.webp` (640 + `-160` kucuk), `img/giris-makine.webp` (Unsplash, ticari serbest; kendi fotografi gelirse degistir), `img/makina-parkuru.webp`. Kokte yalniz ikonlar, `og-image.jpg`, `kartvizit.webp` (JSON-LD), `makinaparkuru.png` (il og:image).
 
 ## Uretim araclari (`_araclar/`, yayina cikmaz; Node: `C:/Program Files/nodejs`)
-- **Fiyat degisince:** `index.html` icindeki `const categories` guncelle -> `node _araclar/listeleri-uret.js` (ana sayfa listesi + `/llms.txt`) -> `node _araclar/il-sayfalari-uret.js` (81 il).
+- **Fiyat degisince:** `index.html` icindeki `const categories` guncelle -> `node _araclar/listeleri-uret.js` (ana sayfa listesi + `/llms.txt`) -> `node _araclar/il-sayfalari-uret.js` (81 il). NK kartvizit fiyati degisirse ayrica: `iller.json` ve il sayfalarinin head bolumu (title, meta, JSON-LD `price`) eski kalir, toplu degistir.
 - **Il sayfalarina elle dokunma.** Icerik `_araclar/iller.json` (ilceler, ilce aciklamalari, SSS, buyuk 10 il icin `giris`); tasarim ana sayfadan kopyalanir. Ana sayfa tasarimi degisince ureticiyi tekrar calistir.
 - Ana sayfa SSS metni dogrudan `index.html`de. Ikon: `_araclar/ikon-uret.py`.
 - Dosyalar CRLF, BOM'suz. `Set-Content` kullanma (Turkce bozar).
