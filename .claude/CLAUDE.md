@@ -46,10 +46,11 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 
 ## Google Ads (16 Ara 2026 yayinlandi)
 - Hesap adi "Karadeniz Matbaa" (hesaptaki Uzman Reklam Ads hesabina dokunma). Kampanya: Arama, tum Turkiye, 115 TL/gun, TBM en fazla 10 TL, 17 sirali kelime, 27 negatif kelime, bitis 15 Oca 2027. AI Max, otomatik oneriler ve otomatik para yukleme KAPALI kalsin.
-- Odeme: 500 TL on odeme, havale; hesaba gecmesi 3-10 gun. Para gecmeden reklam cikmaz. Yeni para yalniz Semih/Mucahit onayiyla.
+- Odeme: 500 TL on odeme, havale; 1 gunde gecti (Google 3-10 gun diyor). Yeni para yalniz Semih/Mucahit onayiyla.
 - Olcum: GA4 `whatsapp_tikla` donusum olarak bagli.
 - Reklam metninde fiyat yaziyor: **kartvizit 400, etiket 450, brosur 600, magnet 750 TL + KDV. Sitede bu fiyatlar degisirse reklami da guncelle.**
-- Siradaki: para gecince yayini dogrula; 4. gunde arama terimlerine bak, bosa giden kelimeyi kapat.
+- 17 Ara 2026: reklam onayli ve yayinda. Ilk veri: 35 gosterim, 3 tik, ort. TBM 8,57 TL.
+- Siradaki: 20-21 Ara 2026 civari arama terimlerine bak, bosa giden kelimeyi kapat.
 
 ## Siradaki isler
 1. Karadeniz Matbaa icin Topkapi adresiyle Google Isletme Profili + musteri yorumlari (kullanici dogrulamasi gerekir; en buyuk eksik).
