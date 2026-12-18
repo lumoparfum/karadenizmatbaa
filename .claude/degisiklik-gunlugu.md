@@ -7,6 +7,9 @@ Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altind
 ### KL kartvizit 360 -> 460 TL (82 sayfa)
 - Semih 100 TL zam istedi.
 
+### NK kartvizit olcusu 90x50 -> 82x52 mm (82 sayfa)
+- Semih: gercek olcu 82x52 mm.
+
 ### Google Ads tiklama siniri 5 -> 8 TL
 - 5 TL ile 1 gunde 17 gosterim, 0 tik. Onceki tiklar 6,5-10 TL arasiydi. Ilk 2 gunde 63 TL ile 7 tik, 2 WhatsApp, 1 is.
 
