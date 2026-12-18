@@ -45,7 +45,7 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - Kiyas: ~25 Kas ve ~11 Ara 2026. Dusus varsa nedenini bul, kullaniciya sade anlat.
 
 ## Google Ads (16 Ara 2026 yayinlandi)
-- Hesap adi "Karadeniz Matbaa" (hesaptaki Uzman Reklam Ads hesabina dokunma). Kampanya: Arama, tum Turkiye, 115 TL/gun, TBM en fazla 5 TL, 17 sirali kelime, 27 negatif kelime, bitis 15 Oca 2027. AI Max, otomatik oneriler ve otomatik para yukleme KAPALI kalsin.
+- Hesap adi "Karadeniz Matbaa" (hesaptaki Uzman Reklam Ads hesabina dokunma). Kampanya: Arama, tum Turkiye, 115 TL/gun, TBM en fazla 8 TL (5 TL denendi: 17-18 Ara hic tik gelmedi), 17 sirali kelime, 27 negatif kelime, bitis 15 Oca 2027. AI Max, otomatik oneriler ve otomatik para yukleme KAPALI kalsin.
 - Odeme: 500 TL on odeme, havale; 1 gunde gecti (Google 3-10 gun diyor). Yeni para yalniz Semih/Mucahit onayiyla.
 - Olcum: GA4 `whatsapp_tikla` donusum olarak bagli.
 - Reklam metninde fiyat yaziyor: **kartvizit 350, etiket 400, brosur 600, magnet 700 TL + KDV. Sitede bu fiyatlar degisirse reklami da guncelle.**

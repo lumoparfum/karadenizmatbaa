@@ -2,6 +2,11 @@
 
 Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altinda; siteye cikmaz.)
 
+## 18 Ara 2026
+
+### Google Ads tiklama siniri 5 -> 8 TL
+- 5 TL ile 1 gunde 17 gosterim, 0 tik. Onceki tiklar 6,5-10 TL arasiydi. Ilk 2 gunde 63 TL ile 7 tik, 2 WhatsApp, 1 is.
+
 ## 17 Ara 2026
 
 ### Kartvizit, magnet, etiket 50 TL ucuzladi (82 sayfa + Google reklami)
