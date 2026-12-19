@@ -49,7 +49,7 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - Odeme: 500 TL on odeme, havale; 1 gunde gecti (Google 3-10 gun diyor). Yeni para yalniz Semih/Mucahit onayiyla.
 - Olcum: GA4 `whatsapp_tikla` donusum olarak bagli.
 - Reklam metninde fiyat yaziyor: **kartvizit 350, etiket 400, brosur 600, magnet 700 TL + KDV. Sitede bu fiyatlar degisirse reklami da guncelle.**
-- 17 Ara 2026: reklam onayli ve yayinda. Ilk veri: 35 gosterim, 3 tik, ort. TBM 8,57 TL.
+- 19 Ara 2026 durumu: 3,5 gunde 358 TL, 48 tik (ort. 7,45 TL), 14 WhatsApp, 2 is (Semih kazanci ~190 + ~600 TL). Bakiye 133 TL.
 - Siradaki: 20-21 Ara 2026 civari arama terimlerine bak, bosa giden kelimeyi kapat.
 
 ## Siradaki isler
