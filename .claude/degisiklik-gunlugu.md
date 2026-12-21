@@ -2,6 +2,11 @@
 
 Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altinda; siteye cikmaz.)
 
+## 21 Ara 2026
+
+### 130gr Eko brosur fiyatlari (82 sayfa)
+- 1GA6 625->700, 1GA5 1.050->1.100, 1GA4 1.600->1.750. Kural (Semih): 130gr, ayni boy 115gr uzerine A6/A7/A5 +100, A4 +200, A3 +300 TL.
+
 ## 18 Ara 2026
 
 ### KL kartvizit 360 -> 460 TL (82 sayfa)
