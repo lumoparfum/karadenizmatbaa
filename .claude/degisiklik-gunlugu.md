@@ -6,6 +6,7 @@ Her degisiklik: eski → yeni + neden. En yeni en ustte. (Repoda .claude/ altind
 
 ### 130gr Eko brosur fiyatlari (82 sayfa)
 - 1GA6 625->700, 1GA5 1.050->1.100, 1GA4 1.600->1.750. Kural (Semih): 130gr, ayni boy 115gr uzerine A6/A7/A5 +100, A4 +200, A3 +300 TL.
+- 130gr Pro: 1HA5 1.150->1.250, 1HA4 1.950->2.100 (Semih istedi).
 
 ## 18 Ara 2026
 
