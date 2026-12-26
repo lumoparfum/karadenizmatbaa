@@ -51,6 +51,7 @@ Her oturumda oku. Tek dogru kaynak bu dosya; bilgi degisince eskisini sil, yenis
 - Reklam metninde fiyat yaziyor: **kartvizit 350, etiket 400, brosur 600, magnet 700 TL + KDV. Sitede bu fiyatlar degisirse reklami da guncelle.**
 - Odemeler: 16 Ara 500 TL, 23 Ara 1.000 TL (havale, 1 gunde gecti). Ilk 500 TL: 5 gunde 67 tik, 21 WhatsApp. 24 Ara: bakiye 895 TL, reklam yeniden yayinda.
 - Butce kurallari (Araclar > Toplu islemler > Kurallar): Cumartesi 00:00 gunluk 300 TL, Pazartesi 00:00 gunluk 115 TL. Cuma Semih "bosum" derse elle 300 yap (Pazartesi kurali 115'e dondurur).
+- Rakip "turmatsan" aramasini negatife EKLEME: Semih ondan ucuz satiyor, o aramadan musteri gelebilir.
 - **Reklamveren dogrulamasi 19 Oca 2027'ye kadar sart, yoksa hesap durur.** Remzi kendi kimligiyle yapacak (Yonetici > Politika > Hesap): kurulus sorulari, belge yukleme, AB siyasi reklam sorusu (Hayir). Inceleme 1-10 gun.
 - Siradaki: arama terimlerine bak, bosa giden kelimeyi kapat.
 
